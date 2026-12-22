@@ -1,20 +1,22 @@
 # IOC Fitness Clients Bundle
 
-Three simple writing tools for online fitness and health coaches. Any coach can use them for free. They also match the lessons of the Fitness Clients Bundle course by Aakash Varma Consulting, and you do not need the course to use them.
+Simple writing tools for online fitness and health coaches: three separate tools, and one that does all three in one chat. Any coach can use them for free. They also match the lessons of the Fitness Clients Bundle course by Aakash Varma Consulting, and you do not need the course to use them.
 
 | Tool | What you type or paste | What you get |
 |---|---|---|
 | Power Funnel Offer | "Create my Power Funnel Offer" and your details, or only your niche | A short 12-part offer, called a Breakthrough Business Model |
 | Power Funnel Copy | Your one-line marketing message and "create funnel copy" | The 8 text parts of a funnel page for free strategy calls |
 | Power Funnel Ad Copy | Your one-line marketing message and "create ad copy variations" | 5 short text ads (text only, no images) |
+| Full Power Funnel | "Create my full Power Funnel" and your details, or only your niche | All three, one step at a time. Type "next" after each step |
 
-Use each one in its own chat, or all three in the same chat.
+Want only one part? Use its own tool. Want everything? Use Full Power Funnel.
 
 ## Examples to try
 
 1. `Create BMC for postpartum fat loss coach`
 2. `"I help IT men aged 30 to 45 lose 7 to 9 kg in 16 weeks using the STRONG™ Framework — without crash diets or long gym sessions." Create funnel copy`
 3. `"I help IT men aged 30 to 45 lose 7 to 9 kg in 16 weeks using the STRONG™ Framework — without crash diets or long gym sessions." Create ad copy variations`
+4. `Create my full Power Funnel. Niche: strength training for men over 40`
 
 The numbers in the examples are made up. Use your own real ones.
 
@@ -32,7 +34,7 @@ The numbers in the examples are made up. Use your own real ones.
 
 ## If something does not work
 
-- **A tool does not start:** open a new chat, type `/` and choose it by name, for example **power-funnel-offer**.
+- **A tool does not start:** open a new chat, type `/` and choose it by name, for example **power-funnel-offer** or **full-power-funnel**.
 - **The tools are not in the list:** check that "Code execution and file creation" is on in Settings, Capabilities.
 - **A detail is wrong:** say what to change, for example "make the headline shorter".
 

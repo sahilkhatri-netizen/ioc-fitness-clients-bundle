@@ -1,6 +1,6 @@
 # IOC Fitness Clients Bundle
 
-Three writing tools for online fitness and health coaches, for Claude. They match the lessons of the Fitness Clients Bundle course, and any coach can use them.
+Writing tools for online fitness and health coaches, for Claude. Three separate tools, and one that does all three in one chat. They match the lessons of the Fitness Clients Bundle course, and any coach can use them.
 
 ## Install
 
@@ -11,4 +11,4 @@ Three writing tools for online fitness and health coaches, for Claude. They matc
 
 ## Use
 
-See the [plugin's own README](ioc-fitness-clients-bundle/README.md) for the three tools, examples, privacy and help.
+See the [plugin's own README](ioc-fitness-clients-bundle/README.md) for the tools, examples, privacy and help.
