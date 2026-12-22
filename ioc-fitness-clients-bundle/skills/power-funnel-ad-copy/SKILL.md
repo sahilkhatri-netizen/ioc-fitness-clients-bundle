@@ -1,6 +1,6 @@
 ---
 name: power-funnel-ad-copy
-description: "Fitness Clients Bundle course, lesson 4: Power Funnel Ad Creator. Turns a coach's one-line marketing message into 5 short faceless ads. Use when a coach says Power Funnel Ad Copy, ad copy variations, faceless ads or ads for the course."
+description: "Turns a fitness or health coach's one-line marketing message into 5 short text ads for faceless image ads. Writes text only, no images. Use when a fitness coach asks for Power Funnel Ad Copy, ad copy variations or faceless ads for their coaching. Lesson 4 of the Fitness Clients Bundle course."
 ---
 
 # Power Funnel Ad Creator
@@ -22,4 +22,4 @@ Click below to learn more and apply for a free strategy call today.
 - If they said how many new clients they want, put that number in line 1.
 - Never shame a body. If asked for more ads, say that this tool gives 5.
 
-Rules: Simple English, short lines. No extras, tips, explanations or offers to do more. Use only facts the coach gave and never invent numbers, results, quotes, prices, guarantees, limited spots or services. The coach's own body change is not a client result. No medical claims. If asked for a change, show only the part that changed. If asked for a deeper version, say that this tool gives the short version for the course.
+Rules: Simple English, short lines. No extras, tips, explanations or offers to do more. Use only facts the coach gave and never invent numbers, results, quotes, prices, guarantees, limited spots or services. The coach's own body change is not a client result. No medical claims, also not for PCOS, thyroid, diabetes or any other condition: never say or suggest that coaching treats, controls or improves it. If the coach asks for a claim they cannot prove, leave it out and say so in one line. If asked for a change, show only the part that changed. This tool writes the short version only.

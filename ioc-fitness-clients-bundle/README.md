@@ -1,12 +1,12 @@
 # IOC Fitness Clients Bundle
 
-Three simple writing tools for online fitness and health coaches. They go with the Fitness Clients Bundle course by Independent Online Coach, and any coach can use them.
+Three simple writing tools for online fitness and health coaches. Any coach can use them for free. They also match the lessons of the Fitness Clients Bundle course by Aakash Varma Consulting, and you do not need the course to use them.
 
-| Tool | Type or paste this | You get |
+| Tool | What you type or paste | What you get |
 |---|---|---|
-| Power Funnel Offer | "Create my Power Funnel Offer" and your details, or only your niche | Your 12-part Breakthrough Business Model |
-| Power Funnel Copy | Your one-line Marketing Message and "create funnel copy" | The 8 parts of your funnel page |
-| Power Funnel Ad Copy | Your one-line Marketing Message and "create ad copy variations" | 5 faceless ads |
+| Power Funnel Offer | "Create my Power Funnel Offer" and your details, or only your niche | A short 12-part offer, called a Breakthrough Business Model |
+| Power Funnel Copy | Your one-line marketing message and "create funnel copy" | The 8 text parts of a funnel page for free strategy calls |
+| Power Funnel Ad Copy | Your one-line marketing message and "create ad copy variations" | 5 short text ads (text only, no images) |
 
 Use each one in its own chat, or all three in the same chat.
 
@@ -16,17 +16,36 @@ Use each one in its own chat, or all three in the same chat.
 2. `"I help IT men aged 30 to 45 lose 7 to 9 kg in 16 weeks using the STRONG™ Framework — without crash diets or long gym sessions." Create funnel copy`
 3. `"I help IT men aged 30 to 45 lose 7 to 9 kg in 16 weeks using the STRONG™ Framework — without crash diets or long gym sessions." Create ad copy variations`
 
-## Good to know
+The numbers in the examples are made up. Use your own real ones.
 
-- Where you see **[ADD: ...]**, a fact about you is missing. Type it in the chat and Claude puts it in.
-- Check everything before you publish it. Use only real client numbers and real client quotes.
-- The tools write marketing text. They do not give medical, diet or training advice.
-- If a tool does not start, type `/` in a new chat and choose it by name, for example **power-funnel-offer**.
+## How it works
+
+- The tools use only the facts you give. Where you see **[ADD: ...]**, a fact is missing. Type it in the chat and Claude puts it in.
+- They are told never to invent client numbers, results, quotes, prices or guarantees, and never to make medical claims.
+- They write marketing text only. They do not give medical, diet or training advice, and they do not promise that anyone will get clients or lose weight.
+
+## Before you publish the text
+
+- Read it and check that every claim is true and that you can prove it.
+- Follow the rules for health and weight loss ads in your country and on the platform where you advertise.
+- The tool suggests names for your framework and website. Check that nobody else already uses them, also before you use the ™ sign.
+
+## If something does not work
+
+- **A tool does not start:** open a new chat, type `/` and choose it by name, for example **power-funnel-offer**.
+- **The tools are not in the list:** check that "Code execution and file creation" is on in Settings, Capabilities.
+- **A detail is wrong:** say what to change, for example "make the headline shorter".
 
 ## Privacy
 
-The plugin contains only written instructions. It runs no code, has no connectors, and collects, stores and sends nothing to us. Your chats stay in your own Claude account.
+The plugin contains only written instructions and one icon. It runs no code, connects to no service, and collects, stores and sends no data. We never see your chats. They stay in your own Claude account, under Anthropic's privacy policy.
 
-## Help
+## Help and security reports
 
-Report a problem at https://github.com/sahilkhatri-netizen/ioc-fitness-clients-bundle/issues
+Questions, problems and security reports: https://github.com/sahilkhatri-netizen/ioc-fitness-clients-bundle/issues
+
+Issues are public, so please leave out personal and client details.
+
+## License
+
+Free to use for your own coaching business. See the LICENSE file for the full terms.

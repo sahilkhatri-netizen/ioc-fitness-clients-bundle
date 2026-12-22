@@ -1,10 +1,18 @@
 {
   "name": "ioc-fitness-clients-bundle",
   "displayName": "IOC Fitness Clients Bundle",
-  "version": "6.0.3",
-  "description": "Three simple tools for the Fitness Clients Bundle course: offer, funnel copy and ads.",
+  "version": "6.1.0",
+  "description": "Three writing tools for online fitness and health coaches: a 12-part coaching offer, funnel page copy, and 5 short text ads.",
   "license": "SEE LICENSE IN LICENSE",
   "author": {
     "name": "Aakash Varma Consulting"
-  }
+  },
+  "homepage": "https://github.com/sahilkhatri-netizen/ioc-fitness-clients-bundle",
+  "repository": "https://github.com/sahilkhatri-netizen/ioc-fitness-clients-bundle",
+  "keywords": [
+    "fitness",
+    "coaching",
+    "marketing",
+    "copywriting"
+  ]
 }

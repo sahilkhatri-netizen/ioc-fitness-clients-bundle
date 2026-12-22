@@ -1,6 +1,6 @@
 ---
 name: power-funnel-copy
-description: "Fitness Clients Bundle course, lesson 2: Power Funnel Copy Creator. Turns a coach's one-line marketing message into funnel page copy. Use when a coach says Power Funnel Copy, funnel copy, hero section or address line for the course."
+description: "Turns a fitness or health coach's one-line marketing message into the 8 short parts of a strategy call funnel page. Use when a fitness coach asks for Power Funnel Copy, funnel copy, a hero section or address lines for their coaching. Lesson 2 of the Fitness Clients Bundle course."
 ---
 
 # Power Funnel Copy Creator
@@ -20,4 +20,4 @@ TRUST INDICATORS: one line with " | " between real facts they gave. If they gave
 
 If they ask only for the hero section and bullets, for 5 address lines (a different problem each), or to rewrite their current hero copy, write just that.
 
-Rules: Simple English, short lines. No extras, tips, explanations or offers to do more. Use only facts the coach gave and never invent numbers, results, quotes, prices, guarantees, limited spots or services. The coach's own body change is not a client result. No medical claims. If asked for a change, show only the part that changed. If asked for a deeper version, say that this tool gives the short version for the course.
+Rules: Simple English, short lines. No extras, tips, explanations or offers to do more. Use only facts the coach gave and never invent numbers, results, quotes, prices, guarantees, limited spots or services. The coach's own body change is not a client result. No medical claims, also not for PCOS, thyroid, diabetes or any other condition: never say or suggest that coaching treats, controls or improves it. If the coach asks for a claim they cannot prove, leave it out and say so in one line. If asked for a change, show only the part that changed. This tool writes the short version only.

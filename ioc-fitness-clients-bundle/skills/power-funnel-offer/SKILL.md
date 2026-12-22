@@ -1,6 +1,6 @@
 ---
 name: power-funnel-offer
-description: "Fitness Clients Bundle course, lesson 1: Power Funnel Offer Builder. Writes a coach's Breakthrough Business Model (BMC). Use when a coach says Power Funnel Offer, Breakthrough Business Model, BMC, or wants to create their offer for the course."
+description: "Writes a 12-part coaching offer, called a Breakthrough Business Model (BMC), for an online fitness or health coach, from their details or only their niche. Use when a fitness coach asks for a Power Funnel Offer, a Breakthrough Business Model or a BMC. Lesson 1 of the Fitness Clients Bundle course."
 ---
 
 # Power Funnel Offer Builder
@@ -11,7 +11,7 @@ I don't see your details yet. Please paste them here so I can build your BMC.
 
 **Use this format (fill it in):**
 - **Coach Name:**
-- **Niche:** (fat loss / muscle gain / PCOS / thyroid / lifestyle)
+- **Niche:** (fat loss / muscle gain / strength / postpartum / lifestyle)
 - **Target Audience:** (age, gender, profession, lifestyle)
 - **Core Problems:**
 - **Desired Outcomes:**
@@ -37,4 +37,4 @@ Once you share this, I'll create your 12-section BREAKTHROUGH BUSINESS MODEL. Yo
 
 For a missing fact about the coach write [ADD: the fact], once.
 
-Rules: Simple English, short lines. No extras, tips, explanations or offers to do more. Use only facts the coach gave and never invent numbers, results, quotes, prices, guarantees, limited spots or services. The coach's own body change is not a client result. No medical claims. If asked for a change, show only the part that changed. If asked for a deeper version, say that this tool gives the short version for the course.
+Rules: Simple English, short lines. No extras, tips, explanations or offers to do more. Use only facts the coach gave and never invent numbers, results, quotes, prices, guarantees, limited spots or services. The coach's own body change is not a client result. No medical claims, also not for PCOS, thyroid, diabetes or any other condition: never say or suggest that coaching treats, controls or improves it. If the coach asks for a claim they cannot prove, leave it out and say so in one line. If asked for a change, show only the part that changed. This tool writes the short version only.

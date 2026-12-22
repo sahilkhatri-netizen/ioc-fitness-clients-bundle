@@ -1,5 +1,6 @@
 {
   "name": "independent-online-coach",
+  "description": "Writing tools for online fitness and health coaches, by Aakash Varma Consulting.",
   "owner": {
     "name": "Aakash Varma Consulting"
   },
@@ -7,7 +8,7 @@
     {
       "name": "ioc-fitness-clients-bundle",
       "source": "./ioc-fitness-clients-bundle",
-      "description": "Three simple tools for the Fitness Clients Bundle course: offer, funnel copy and ads."
+      "description": "Three writing tools for online fitness and health coaches: a 12-part coaching offer, funnel page copy, and 5 short text ads."
     }
   ]
 }
