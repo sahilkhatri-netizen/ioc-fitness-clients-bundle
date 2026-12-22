@@ -1,0 +1,9 @@
+{
+  "name": "ioc-fitness-clients-bundle",
+  "displayName": "IOC Fitness Clients Bundle",
+  "version": "6.0.2",
+  "description": "Three simple tools for the Fitness Clients Bundle course: offer, funnel copy and ads.",
+  "author": {
+    "name": "Aakash Varma Consulting"
+  }
+}

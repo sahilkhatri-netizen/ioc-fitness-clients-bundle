@@ -1,0 +1,13 @@
+{
+  "name": "independent-online-coach",
+  "owner": {
+    "name": "Aakash Varma Consulting"
+  },
+  "plugins": [
+    {
+      "name": "ioc-fitness-clients-bundle",
+      "source": "./ioc-fitness-clients-bundle",
+      "description": "Three simple tools for the Fitness Clients Bundle course: offer, funnel copy and ads."
+    }
+  ]
+}
