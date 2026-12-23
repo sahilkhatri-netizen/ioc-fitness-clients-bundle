@@ -1,8 +1,8 @@
 {
   "name": "ioc-fitness-clients-bundle",
   "displayName": "IOC Fitness Clients Bundle",
-  "version": "6.2.0",
-  "description": "Writing tools for online fitness and health coaches: a 12-part coaching offer, funnel page copy, and 5 short text ads. Use each one alone, or all three in one chat.",
+  "version": "7.0.0",
+  "description": "Writing tools for online fitness and health coaches: a complete 12-part coaching offer, funnel page copy, and 10 text ads. Use each one alone, or all three in one chat.",
   "license": "SEE LICENSE IN LICENSE",
   "author": {
     "name": "Aakash Varma Consulting"

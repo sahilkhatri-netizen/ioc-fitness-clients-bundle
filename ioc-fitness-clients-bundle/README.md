@@ -4,9 +4,9 @@ Simple writing tools for online fitness and health coaches: three separate tools
 
 | Tool | What you type or paste | What you get |
 |---|---|---|
-| Power Funnel Offer | "Create my Power Funnel Offer" and your details, or only your niche | A short 12-part offer, called a Breakthrough Business Model |
+| Power Funnel Offer | "Create my Power Funnel Offer" and your details, or only your niche | A complete 12-part offer, called a Breakthrough Business Model |
 | Power Funnel Copy | Your one-line marketing message and "create funnel copy" | The 8 text parts of a funnel page for free strategy calls |
-| Power Funnel Ad Copy | Your one-line marketing message and "create ad copy variations" | 5 short text ads (text only, no images) |
+| Power Funnel Ad Copy | Your one-line marketing message and "create ad copy variations" | 10 text ads (text only, no images) |
 | Full Power Funnel | "Create my full Power Funnel" and your details, or only your niche | All three, one step at a time. Type "next" after each step |
 
 Want only one part? Use its own tool. Want everything? Use Full Power Funnel.
