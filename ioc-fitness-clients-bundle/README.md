@@ -5,7 +5,7 @@ Simple writing tools for online fitness and health coaches: three separate tools
 | Tool | What you type or paste | What you get |
 |---|---|---|
 | Power Funnel Offer | "Create my Power Funnel Offer" and your details, or only your niche | A complete 12-part offer, called a Breakthrough Business Model |
-| Power Funnel Copy | Your one-line marketing message and "create funnel copy" | The 8 text parts of a funnel page for free strategy calls |
+| Power Funnel Copy | Your one-line marketing message, your framework steps if you have them, and "create funnel copy" | The 8 text parts of a funnel page for free strategy calls |
 | Power Funnel Ad Copy | Your one-line marketing message and "create ad copy variations" | 10 text ads (text only, no images) |
 | Full Power Funnel | "Create my full Power Funnel" and your details, or only your niche | All three, one step at a time. Type "next" after each step |
 
@@ -23,7 +23,8 @@ The numbers in the examples are made up. Use your own real ones.
 ## How it works
 
 - The tools use only the facts you give. Where you see **[ADD: ...]**, a fact is missing. Type it in the chat and Claude puts it in.
-- They are told never to invent client numbers, results, quotes, prices or guarantees, and never to make medical claims.
+- They are told never to invent client numbers, results, quotes, prices or guarantees, and never to make medical claims. Coaching can support habits, strength and energy next to medical care. It does not treat any condition.
+- Under the funnel copy you see two optional lines, about limited spots and a refund guarantee. They are only a reminder. Add them only if they are true for you.
 - They write marketing text only. They do not give medical, diet or training advice, and they do not promise that anyone will get clients or lose weight.
 
 ## Before you publish the text
